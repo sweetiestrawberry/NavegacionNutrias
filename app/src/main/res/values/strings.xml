@@ -1,0 +1,15 @@
+    <resources>
+        <string name="app_name">BottomNavBar</string>
+        <string name="home_screen">Inicio</string>
+        <string name="favorites_screen">Favoritos</string>
+        <string name="notification_screen">Notificacion</string>
+        <string name="settings_screen">Ajustes</string>
+        <string name="profile_screen">Perfil</string>
+        <string name="share_app">Compartir App</string>
+        <string name="change_language">Cambiar Idioma</string>
+        <string name="texto_home">Pantalla de inicio</string>
+        <string name="texto_favorites">Pantalla de favoritos</string>
+        <string name="texto_notification">Pantalla de Notificaciones</string>
+        <string name="texto_settings">Pantalla de Ajustes</string>
+        <string name="texto_profile">Pantalla de Perfil</string>
+    </resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BottomNavBar</string>
+    <string name="home_screen">Home</string>
+    <string name="favorites_screen">Favorites</string>
+    <string name="notification_screen">Notification</string>
+    <string name="settings_screen">Settings</string>
+    <string name="profile_screen">Profile</string>
+    <string name="share_app">Share App</string>
+    <string name="change_language">Change Language</string>
+    <string name="texto_home">Home Screen</string>
+    <string name="texto_favorites">Fvaorites Screen</string>
+    <string name="texto_notification">Notification Screen</string>
+    <string name="texto_settings">Settings Screen</string>
+    <string name="texto_profile">Profile Screen</string>
+</resources>
